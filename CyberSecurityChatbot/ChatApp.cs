@@ -1,6 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Text;
+using System.Media;
 
 namespace CyberSecurityChatbot
 {
@@ -9,9 +10,16 @@ namespace CyberSecurityChatbot
     {
         public void PlayGreeting()
         {
-            // Simulate playing a recorded voice greeting
-            Console.WriteLine("Playing greeting audio...");
-            Thread.Sleep(2000); // Simulate delay for audio
+            // Use the file name directly if it is in the output directory
+            using (SoundPlayer player = new SoundPlayer("C:\\Users\\lwand\\source\\repos\\CyberSecurityChatbot\\CyberSecurityChatbot\\WelcomVid.wav"))
+            {
+                Console.WriteLine("Playing sound...");
+
+                // Use PlaySync() in console apps to prevent the program 
+                // from closing before the sound finishes.
+                player.PlaySync();
+            }
+
         }
 
         public void DisplayLogo()

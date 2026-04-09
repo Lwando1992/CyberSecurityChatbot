@@ -18,21 +18,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "ChatApp.cs",
-              "DocumentMoniker": "C:\\Users\\lwand\\source\\repos\\CyberSecurityChatbot\\CyberSecurityChatbot\\ChatApp.cs",
-              "RelativeDocumentMoniker": "CyberSecurityChatbot\\ChatApp.cs",
-              "ToolTip": "C:\\Users\\lwand\\source\\repos\\CyberSecurityChatbot\\CyberSecurityChatbot\\ChatApp.cs",
-              "RelativeToolTip": "CyberSecurityChatbot\\ChatApp.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAADoAAAAOAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-09T09:00:26.697Z",
-              "EditorCaption": ""
-            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
@@ -41,9 +28,22 @@
               "RelativeDocumentMoniker": "CyberSecurityChatbot\\Program.cs",
               "ToolTip": "C:\\Users\\lwand\\source\\repos\\CyberSecurityChatbot\\CyberSecurityChatbot\\Program.cs",
               "RelativeToolTip": "CyberSecurityChatbot\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-26T16:39:17.627Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ChatApp.cs",
+              "DocumentMoniker": "C:\\Users\\lwand\\source\\repos\\CyberSecurityChatbot\\CyberSecurityChatbot\\ChatApp.cs",
+              "RelativeDocumentMoniker": "CyberSecurityChatbot\\ChatApp.cs",
+              "ToolTip": "C:\\Users\\lwand\\source\\repos\\CyberSecurityChatbot\\CyberSecurityChatbot\\ChatApp.cs",
+              "RelativeToolTip": "CyberSecurityChatbot\\ChatApp.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA0AAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T09:00:26.697Z",
               "EditorCaption": ""
             }
           ]
