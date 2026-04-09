@@ -12,3 +12,4 @@ C:\Users\lwand\source\repos\CyberSecurityChatbot\CyberSecurityChatbot\obj\Debug\
 C:\Users\lwand\source\repos\CyberSecurityChatbot\CyberSecurityChatbot\obj\Debug\net10.0\CyberSecurityChatbot.pdb
 C:\Users\lwand\source\repos\CyberSecurityChatbot\CyberSecurityChatbot\obj\Debug\net10.0\CyberSecurityChatbot.genruntimeconfig.cache
 C:\Users\lwand\source\repos\CyberSecurityChatbot\CyberSecurityChatbot\obj\Debug\net10.0\ref\CyberSecurityChatbot.dll
+C:\Users\lwand\source\repos\CyberSecurityChatbot\CyberSecurityChatbot\obj\Debug\net10.0\CyberSecurityChatbot.sourcelink.json
