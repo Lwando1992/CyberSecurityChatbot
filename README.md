@@ -1,4 +1,4 @@
-#CybebeSecurityChataBot
+# CybebeSecurityChataBot
 The Cyber Security Chatbot application is designed to assist users with inquiries related to cyber security. The application is structured in C# and utilizes Windows Forms for its graphical user interface. Below is a breakdown of its components and functionality.
 
 ## Code Structure
@@ -29,7 +29,7 @@ Open Visual Studio, create a new Windows Forms App (.NET Framework) project, and
 Copy the provided code into the respective files (ChatApp.cs, Program.cs, Form1.cs, and Form1.Designer.cs).
 ### Add Sound File
 Place the WelcomVid.wav sound file in the specified directory or update the path in the PlayGreeting method accordingly.
-###Build and Run
+### Build and Run
 Compile the project and run it. The application should launch, allowing user interaction with the chatbot.
 
 This application serves as an engaging tool for educating users about cyber security best practices while providing a user-friendly interface.
