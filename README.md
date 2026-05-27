@@ -19,15 +19,15 @@ Upon launching, the application plays a greeting sound and displays a logo.
 The user is prompted to enter their name, which is then used to personalize interactions.
 The chatbot responds to specific keywords with pre-defined messages, while also handling general inquiries about its purpose and capabilities.
 
-##Setup Steps
-###Environment Setup 
+## Setup Steps
+### Environment Setup 
 Ensure that you have Visual Studio installed with the .NET desktop development workload.
 
-###Create a New Project
+### Create a New Project
 Open Visual Studio, create a new Windows Forms App (.NET Framework) project, and name it appropriately.
-###Add Code
+### Add Code
 Copy the provided code into the respective files (ChatApp.cs, Program.cs, Form1.cs, and Form1.Designer.cs).
-###Add Sound File
+### Add Sound File
 Place the WelcomVid.wav sound file in the specified directory or update the path in the PlayGreeting method accordingly.
 ###Build and Run
 Compile the project and run it. The application should launch, allowing user interaction with the chatbot.
